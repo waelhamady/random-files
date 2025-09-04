@@ -1,0 +1,118 @@
+<p><img src="./?_task=settings&amp;_framed=1&amp;_from=add-identity&amp;_action=upload-display&amp;_file=rcmfile37531756998814093529400" alt="" /></p>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&family=Open+Sans:wght@300;400;600;700&display=swap');
+
+    * {margin: 0; padding: 0; box-sizing: border-box;}
+    body {font-family: 'Open Sans', 'Tajawal', sans-serif;}
+
+    .signature-container {
+        max-width: 600px;
+        width: 100%;
+        background: linear-gradient(135deg, #054239 0%, #002623 100%);
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .signature-header {
+        background: rgba(0, 0, 0, 0.2);
+        padding: 12px 20px;
+        display: flex;
+        align-items: center;
+        border-bottom: 2px solid #b9a779;
+    }
+.logo {
+    width: 50px;       /* نفس حجم الصورة التي وضعتها inline */
+    height: 50px;
+    margin-right: 15px; /* زيادة المسافة قليلًا لتعطي توازن أفضل */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+    .logo svg {
+        width: 100%;
+        height: 100%;
+    }
+
+    .ministry-name {color: #edebe0;}
+.ministry-name h2 {
+    font-weight: 700;
+    font-size: 16px;
+    margin-bottom: 4px; /* زيادة المسافة بين العنوان الفرعي والنص العربي */
+}
+.ministry-name p {
+    font-size: 12px;
+    opacity: 0.9;
+    margin-top: 0; /* إزالة أي مسافة غير مرغوبة */
+}
+
+
+    .signature-body {
+        padding: 15px 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .info-item {
+        display: flex;
+        align-items: center;
+        color: #edebe0;
+        font-size: 13px;
+        line-height: 1.4;
+    }
+
+    .info-item svg {
+        width: 16px;
+        height: 16px;
+        margin-right: 8px;
+        fill: #b9a779;
+        flex-shrink: 0;
+    }
+
+    .info-item a {
+        color: #edebe0;
+        text-decoration: none;
+    }
+    .info-item a:hover {color: #b9a779;}
+
+    .social-links {
+        display: flex;
+        gap: 10px;
+        margin-top: 5px;
+    }
+    .social-links a {
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        background: #b9a779;
+        color: #054239;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 14px;
+        text-decoration: none;
+        transition: all 0.3s ease;
+    }
+    .social-links a:hover {
+        background: #edebe0;
+        transform: translateY(-2px);
+    }
+</style>
+<div class="signature-container">
+<div class="signature-header">
+<div class="logo"><img style="width: 50px; height: 50px; object-fit: contain;" src="https://syrian.zone/syid/materials/logo.ai.svg" alt="شعار الوزارة" /></div>
+<div class="ministry-name">
+<h2>وزارة الطوارئ وإدارة الكوارث</h2>
+<p>Ministry of Emergency and Disaster Management</p>
+</div>
+</div>
+<div class="signature-body">
+<div class="info-item"><a href="https://github.com/waelhamady/random-files/blob/main/logo.ai.svg" target="_blank" rel="noopener">سوريا، دمشق، البرامكة، خلف ملعب تشرين</a></div>
+<div class="info-item"><a href="https://maps.app.goo.gl/8r6KGAiDZzaWm4o48" target="_blank" rel="noopener">Syria, Damascus, Al-Baramkeh, behind Tishreen Stadium</a></div>
+<div class="info-item">+963 965 970 599</div>
+<div class="info-item"><a href="mailto:contact@med.gov.sy">contact@med.gov.sy</a></div>
+<div class="social-links"><a href="https://www.facebook.com/people/وزارة-الطوارئ-وإدارة-الكوارث-السورية/61574780714760/?locale=tr_TR" target="_blank" rel="noopener">f</a> <a href="https://x.com/SyMOEADM" target="_blank" rel="noopener">X</a></div>
+</div>
+</div>
